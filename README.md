@@ -30,6 +30,19 @@ func main() {
 }
 ```
 
+```bash
+$ whoami
+uveis
+
+$ cat about.txt
+Role     : Backend Developer
+Stack    : Go · Dart · Python
+OS       : Linux
+Editor   : Neovim
+Focus    : серверные проекты, CLI-инструменты, веб
+Status   : открыт к заказам 🟢
+```
+
 <div align="center">
 
 </div>
