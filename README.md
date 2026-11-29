@@ -39,7 +39,10 @@ func main() {
 
 <div align="center">
 
-[![KellerHalm Contributions](https://ghchart.rshah.org/94E2D5/KellerHalm)](https://github.com/KellerHalm)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KellerHalm/KellerHalm/output/snake-mocha.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/KellerHalm/KellerHalm/output/snake-latte.svg" />
+</picture>
 
 </div>
 
