@@ -132,3 +132,10 @@ func main() {
 ![Vim](https://img.shields.io/badge/vim-89B4FA?style=for-the-badge&logo=vim&logoColor=1E1E2E)
 ![Nvim](https://img.shields.io/badge/nvim-89B4FA?style=for-the-badge&logo=neovim&logoColor=1E1E2E)
 ![XML](https://img.shields.io/badge/xml-89B4FA?style=for-the-badge&logo=xml&logoColor=1E1E2E)
+
+
+<div align="center">
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&height=100&color=0:94E2D5,100:CBA6F7&section=footer)
+
+</div>
