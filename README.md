@@ -68,7 +68,7 @@ func main() {
 <div align="center">
 <!-- Profile Views -->
 <a href="https://github.com/KellerHalm" target="_blank">
-  <img src="https://komarev.com/ghpvc/?username=KellerHalm&label=Profile%20views&color=94E2D5&style=for-the-badge&logo=github&logoColor=CDD6F4"
+  <img src="https://komarev.com/ghpvc/?username=KellerHalm&label=Profile%20views&color=CBA6F7&style=for-the-badge&logo=github&logoColor=CDD6F4"
        alt="Profile Views Badge" /></a>
 
 <!-- Total Stars -->
