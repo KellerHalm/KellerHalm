@@ -1,8 +1,5 @@
-<div align="center">
+<img src="https://raw.githubusercontent.com/D3Ext/aesthetic-wallpapers/main/images/nord_car_live.gif">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&height=180&color=0:CBA6F7,100:94E2D5&text=Uveis%20Dzaurov&fontColor=1E1E2E&fontSize=44&fontAlignY=38&desc=Backend%20Developer&descColor=1E1E2E&descAlignY=58&section=header)
-
-</div>
 
 ## 👋 Hello User! My name is Uveis. 
 ## 🚀 I'm a Backend Developer
