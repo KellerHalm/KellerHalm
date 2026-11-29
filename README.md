@@ -38,8 +38,8 @@ func main() {
 <br/>
 
 <div align="center">
-  
-[![KellerHalm GitHub Activity Stats](https://github-readme-activity-graph.vercel.app/graph?username=KellerHalm&bg_color=1E1E2E&color=94E2D5&line=CBA6F7&point=CDD6F4&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+[![KellerHalm Contributions](https://ghchart.rshah.org/94E2D5/KellerHalm)](https://github.com/KellerHalm)
 
 </div>
 
