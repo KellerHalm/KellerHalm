@@ -3,7 +3,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=CBA6F7&center=true&vCenter=true&width=520&lines=Привет!+Я+Uveis+👋;Backend+Developer+на+Go;Пишу+код,+исправляю+баги,+пью+кофе+☕)](https://github.com/KellerHalm)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=CBA6F7&center=true&vCenter=true&width=520&lines=Hello!+My+name+is+Uveis+I'm+Backend+enthusiast;Backend+Developer+на+Go;Пишу+код,+исправляю+баги,+пью+кофе+☕)](https://github.com/KellerHalm)
 
 </div>
 
