@@ -7,31 +7,23 @@
 
 </div>
 
-```GO
-package main
-
-type Profile struct {
-	Name      string
-	Role      string
-	CurrentOS string
-}
-
-func (p Profile) Bio() string {
-	return "Пишу код, исправляю баги, пью кофе."
+```go
+type Developer struct {
+	Name  string
+	Role  string
+	OS    string
+	Stack []string
 }
 
 func main() {
-	profile := Profile{
-		Name:      "Uveis Dzaurov",
-		Role:      "Backend Developer",
-		CurrentOS: "Linux",
+	me := Developer{
+		Name:  "Uveis Dzaurov",
+		Role:  "Backend Developer",
+		OS:    "Linux",
+		Stack: []string{"Go", "Dart", "Python"},
 	}
-
-	stack := map[string][]string{
-		"Languages": { "GO", "Dart", "Python"   },
-		"Tools":     { "WSL", "Obsidian", "Git" },
-	}
-} 
+	fmt.Println(me.Name, "пишет код, исправляет баги, пьёт кофе")
+}
 ```
 
 <div align="center">
