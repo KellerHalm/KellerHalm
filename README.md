@@ -64,23 +64,21 @@ func main() {
 </div>
 
 
- <div align="center">
+<div align="center">
 <!-- Profile Views -->
 <a href="https://github.com/KellerHalm" target="_blank">
-  <img src="https://komarev.com/ghpvc/?username=KellerHalm&label=Profile%20views&color=5e81ac&style=for-the-badge&logo=github&logoColor=white&Color=black" 
+  <img src="https://komarev.com/ghpvc/?username=KellerHalm&label=Profile%20views&color=94E2D5&style=for-the-badge&logo=github&logoColor=CDD6F4"
        alt="Profile Views Badge" /></a>
 
-<!-- Total Stars with GitHub Logo -->
+<!-- Total Stars -->
 <a href="https://github.com/KellerHalm?tab=repositories&sort=stargazers" target="_blank">
   <img alt="Total Stars" title="Total stars on GitHub"
-       src="https://img.shields.io/github/stars/KellerHalm?style=for-the-badge&label=Stars&color=bf616a&logo=github" /></a>
+       src="https://img.shields.io/github/stars/KellerHalm?style=for-the-badge&label=Stars&color=F9E2AF&labelColor=1E1E2E&logo=github&logoColor=CDD6F4" /></a>
 
-<!-- Followers with GitHub Logo -->
+<!-- Followers -->
 <a href="https://github.com/KellerHalm?tab=followers" target="_blank">
   <img alt="Followers" title="Follow me on GitHub"
-       src="https://img.shields.io/github/followers/KellerHalm?style=for-the-badge&label=Followers&color=5e81ac&logo=github" />
-</a>
-
+       src="https://img.shields.io/github/followers/KellerHalm?style=for-the-badge&label=Followers&color=CBA6F7&labelColor=1E1E2E&logo=github&logoColor=CDD6F4" /></a>
 </div>
 
 
