@@ -1,8 +1,11 @@
 <img src="https://raw.githubusercontent.com/D3Ext/aesthetic-wallpapers/main/images/nord_car_live.gif">
 
 
-## 👋 Hello User! My name is Uveis. 
-## 🚀 I'm a Backend Developer
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=CBA6F7&center=true&vCenter=true&width=520&lines=Привет!+Я+Uveis+👋;Backend+Developer+на+Go;Пишу+код,+исправляю+баги,+пью+кофе+☕)](https://github.com/KellerHalm)
+
+</div>
 
 ```GO
 package main
