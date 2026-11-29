@@ -63,6 +63,27 @@ func main() {
 
 </div>
 
+### 📊 GitHub Stats
+
+<div align="center">
+
+<a href="https://github.com/KellerHalm">
+  <img height="180" alt="GitHub Stats"
+       src="https://github-readme-stats.vercel.app/api?username=KellerHalm&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=1E1E2E&title_color=CBA6F7&icon_color=94E2D5&text_color=CDD6F4" />
+</a>
+
+<a href="https://github.com/KellerHalm?tab=repositories">
+  <img height="180" alt="Top Languages"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=KellerHalm&layout=compact&hide_border=true&langs_count=8&bg_color=1E1E2E&title_color=CBA6F7&text_color=CDD6F4" />
+</a>
+
+<br/>
+
+<img alt="GitHub Streak"
+     src="https://streak-stats.demolab.com?user=KellerHalm&hide_border=true&background=1E1E2E&ring=CBA6F7&fire=94E2D5&currStreakNum=CDD6F4&sideNums=CDD6F4&currStreakLabel=CDD6F4&sideLabels=CDD6F4&dates=CDD6F4" />
+
+</div>
+
 
 
 ### 💻 Language and Tools 
