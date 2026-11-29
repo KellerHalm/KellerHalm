@@ -39,10 +39,12 @@ func main() {
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KellerHalm/KellerHalm/output/snake-mocha.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/KellerHalm/KellerHalm/output/snake-latte.svg" />
-</picture>
+<a href="https://github.com/KellerHalm">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/CBA6F7/KellerHalm" />
+    <img alt="KellerHalm Contributions" src="https://ghchart.rshah.org/8839EF/KellerHalm" />
+  </picture>
+</a>
 
 </div>
 
