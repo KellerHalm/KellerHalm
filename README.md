@@ -8,6 +8,10 @@
 </div>
 
 ```go
+package main
+
+import "fmt"
+
 type Developer struct {
 	Name  string
 	Role  string
@@ -22,7 +26,7 @@ func main() {
 		OS:    "Linux",
 		Stack: []string{"Go", "Dart", "Python"},
 	}
-	fmt.Println(me.Name, "пишет код, исправляет баги, пьёт кофе")
+	fmt.Println(me.Name, "пишу код, исправляю баги, пью кофе")
 }
 ```
 
